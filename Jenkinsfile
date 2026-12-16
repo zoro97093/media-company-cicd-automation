@@ -359,7 +359,7 @@ def deploy(environment, service_type, image):
         )
 
 if __name__ == "__main__":
-    if len(sys.argv) != 4 or sys.argv[1] != "deploy":
+    if len(sys.argv) != 5 or sys.argv[1] != "deploy":
         print("Usage: python deploy_ecs.py deploy ENV SERVICE IMAGE")
         sys.exit(1)
 
