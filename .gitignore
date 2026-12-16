@@ -9,3 +9,13 @@ venv/
 htmlcov/
 .idea/
 .vscode/
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+terraform.tfvars
+**/.terraform/
+tfplan
